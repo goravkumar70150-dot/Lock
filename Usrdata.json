@@ -11,4 +11,11 @@
         "expirydate": "15-06-2025",
         "Allowoffline": false
     }
+    {
+        "device_id": "f92981ce7eb34a81",
+        "key": "key4545",
+        "expirydate": "15-06-2026",
+        "Allowoffline": true
+    }
 ]
+
